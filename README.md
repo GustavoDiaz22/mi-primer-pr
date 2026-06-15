@@ -6,7 +6,7 @@ Un proyecto de ejemplo para aprender el flujo de Pull Requests con GitHub.
 
 Este repositorio muestra cómo contribuir a un proyecto usando ramas y Pull Requests.
 
-## Como contribuir
+## Cómo contribuir
 
 1. Crea una rama nueva: `git checkout -b mi-mejora`
 2. Haz tus cambios
